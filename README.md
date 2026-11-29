@@ -64,7 +64,7 @@
 ---
 
 <p align="center">
-  <sub>Keep building. Keep learning.</sub>
+  <sub>Always curious, always creating.</sub>
 </p>
 
 ---
